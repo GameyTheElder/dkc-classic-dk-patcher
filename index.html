@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Classic DK &amp; DK Jr in Donkey Kong Country</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <section class="cabinet" aria-label="Patcher">
+    <header class="marquee">
+      <h1>Classic DK &amp; DK&nbsp;Jr</h1>
+      <p>in Donkey Kong Country</p>
+    </header>
+
+    <div class="bezel">
+      <div class="crt" id="crt" data-mode="idle">
+        <div class="hud"><span><b>ROM</b><span id="ver">----</span></span><span><b>CRC</b><span id="crc">--------</span></span></div>
+        <div class="stage" aria-hidden="true">
+          <div class="sprite dk"></div>
+          <div class="girder"></div>
+        </div>
+        <div class="prompt" role="status" aria-live="polite">
+          <div class="say blink" id="say">Insert ROM</div>
+          <div class="hint" id="hint">Drop your ROM here or use Insert ROM below</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel">
+      <label class="coin">
+        <span class="slot" aria-hidden="true"></span>
+        <span><strong>Insert ROM</strong><small>Donkey Kong Country (USA)</small></span>
+        <input id="rom" type="file" accept=".sfc,.smc,.bin,application/octet-stream">
+      </label>
+      <div class="startwrap">
+        <button class="start" id="start" type="button" disabled aria-label="Start: save patched ROM" aria-describedby="cap">Start</button>
+        <span class="cap" id="cap">Save patched ROM</span>
+      </div>
+    </div>
+  </section>
+
+  <p class="note">Your ROM never leaves this page. Patching runs in your browser and nothing is uploaded.</p>
+
+  <section class="card">
+    <div>
+      <h2>What changes</h2>
+      <p>Donkey Kong becomes the 1981 arcade Donkey Kong and Diddy becomes Donkey Kong Jr., in the levels, on the world map, in the HUD and on the extra-life balloons. The file select, title screen, mode menu, game over screen and intro change too.</p>
+    </div>
+    <div>
+      <h2>Bring your own ROM</h2>
+      <p>Use a dump of a Donkey Kong Country cartridge you own. The patch holds only the new graphics and code, plus references to data in your ROM, so this site holds no Nintendo game data. A 512-byte copier header is removed for you.</p>
+    </div>
+    <div class="roms">
+      <h2>Accepted ROMs</h2>
+      <table>
+        <thead><tr><th scope="col">Version</th><th scope="col">CRC32</th><th scope="col">Patch</th></tr></thead>
+        <tbody>
+          <tr><td>USA v1.0</td><td>C946DCA0</td><td><a href="DKC_ClassicDK_DKJr.bps" download>BPS</a></td></tr>
+          <tr><td>USA Rev 1</td><td>3EAA5697</td><td><a href="DKC_ClassicDK_DKJr_Rev1.bps" download>BPS</a></td></tr>
+          <tr><td>USA Rev 2</td><td>762AF827</td><td><a href="DKC_ClassicDK_DKJr_Rev2.bps" download>BPS</a></td></tr>
+        </tbody>
+        <caption>The screen finds your version for you. The BPS files work with Floating IPS or any BPS patcher. European and Japanese versions aren't supported.</caption>
+      </table>
+    </div>
+    <div>
+      <h2>Credits</h2>
+      <ul>
+        <li>Classic DK and DK Jr sprites by spacepig22, from <a href="https://www.spriters-resource.com/custom_edited/donkeykongcustoms/asset/106007/">The Spriters Resource</a></li>
+        <li>Title screen, mode menu, map rock face and file-select head adapted from spacepig22's original <a href="https://www.youtube.com/watch?v=X0w2lrn0a4Q">After Effects video</a></li>
+        <li>ROM addresses from Yoshifanatic1's <a href="https://github.com/Yoshifanatic1/Donkey-Kong-Country-1-Disassembly">DKC1 disassembly</a></li>
+      </ul>
+    </div>
+    <div>
+      <h2>Fonts</h2>
+      <p>Bungee by David Jonathan Ross and VT323 by Peter Hull, both under the SIL Open Font License (<a href="fonts/OFL-Bungee.txt">Bungee</a>, <a href="fonts/OFL-VT323.txt">VT323</a>).</p>
+    </div>
+  </section>
+
+  <footer>Unofficial fan project, not affiliated with or endorsed by Nintendo or Rare. Donkey Kong Country is © Nintendo / Rare.</footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
