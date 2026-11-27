@@ -4,7 +4,7 @@
 
 **The 1981 arcade Kongs take over Donkey Kong Country.**
 
-<img src="readme/gameplay.gif" width="512" alt="Gameplay: Classic Donkey Kong and Donkey Kong Jr. in Jungle Hijinxs">
+<img src="readme/gameplay.gif" width="512" alt="Gameplay: Classic DK swings into the intro, then runs, rolls and jumps through Jungle Hijinxs with DK Jr.">
 
 ### [▶ Patch your ROM in the browser](https://gameytheelder.github.io/dkc-classic-dk-patcher/)
 
