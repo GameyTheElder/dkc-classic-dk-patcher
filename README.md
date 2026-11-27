@@ -57,4 +57,4 @@ Saves carry over between the three USA versions. European and Japanese ROMs are 
 - **ROM addresses and formats:** [Yoshifanatic1's DKC1 disassembly](https://github.com/Yoshifanatic1/Donkey-Kong-Country-1-Disassembly)
 - **Patch:** GameyTheElder
 
-<sub>Donkey Kong Country is © Nintendo / Rare. This is a free fan patch, not affiliated with or endorsed by Nintendo. It contains no game data; you need your own ROM.</sub>
+<sub>Donkey Kong Country, Donkey Kong and Donkey Kong Jr. are trademarks of Nintendo. Donkey Kong Country is © Nintendo / Rare. This is a free, unofficial fan patch, not affiliated with or endorsed by Nintendo or Rare. The patches contain no data from the original game: they hold only new graphics and changes, and work only with a ROM you supply yourself. No ROMs are provided or linked.</sub>
