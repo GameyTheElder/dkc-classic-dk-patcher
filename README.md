@@ -44,9 +44,9 @@ Donkey Kong becomes the original arcade **Donkey Kong**, and Diddy becomes **Don
 
 | Your ROM | CRC32 before | Patch | CRC32 after |
 |---|---|---|---|
-| Donkey Kong Country (USA) v1.0 | `C946DCA0` | [`DKC_ClassicDK_DKJr.bps`](DKC_ClassicDK_DKJr.bps) | `D0E600E0` |
-| Donkey Kong Country (USA) Rev 1 | `3EAA5697` | [`DKC_ClassicDK_DKJr_Rev1.bps`](DKC_ClassicDK_DKJr_Rev1.bps) | `A0A699DB` |
-| Donkey Kong Country (USA) Rev 2 | `762AF827` | [`DKC_ClassicDK_DKJr_Rev2.bps`](DKC_ClassicDK_DKJr_Rev2.bps) | `8EDEE3A1` |
+| Donkey Kong Country (USA) v1.0 | `C946DCA0` | [`DKC_ClassicDK_DKJr.bps`](DKC_ClassicDK_DKJr.bps) | `4A326E41` |
+| Donkey Kong Country (USA) Rev 1 | `3EAA5697` | [`DKC_ClassicDK_DKJr_Rev1.bps`](DKC_ClassicDK_DKJr_Rev1.bps) | `FE46D8BE` |
+| Donkey Kong Country (USA) Rev 2 | `762AF827` | [`DKC_ClassicDK_DKJr_Rev2.bps`](DKC_ClassicDK_DKJr_Rev2.bps) | `F77570C2` |
 
 Saves carry over between the three USA versions. European and Japanese ROMs are not supported. Plays in any SNES emulator or on a flash cart.
 
