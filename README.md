@@ -52,7 +52,7 @@ Saves carry over between the three USA versions. European and Japanese ROMs are 
 
 ## Credits
 
-- **Classic DK and DK Jr sprites:** [spacepig22](https://www.spriters-resource.com/custom_edited/donkeykongcustoms/asset/106007/)
+- **Classic DK and DK Jr sprites:** [Michael Ropple (spacepig22)](https://www.spriters-resource.com/custom_edited/donkeykongcustoms/asset/106007/)
 - **Title screen, mode menu, world map rock face and file-select head:** adapted from stills of spacepig22's original [After Effects video](https://www.youtube.com/watch?v=X0w2lrn0a4Q)
 - **ROM addresses and formats:** [Yoshifanatic1's DKC1 disassembly](https://github.com/Yoshifanatic1/Donkey-Kong-Country-1-Disassembly)
 - **Patch:** GameyTheElder
